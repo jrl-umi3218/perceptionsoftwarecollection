@@ -116,6 +116,7 @@ Perception-Control bridge for tactile sensing and visual servoing:
 - [ur_control](https://github.com/GuicarMIS/ur_control) - ROS2 C++ code to control UR robots in Cartesian velocity
 
 ### Others
+- [RGB-D Immersion for Unreal Engine 5.1 with Azure Kinect](https://github.com/isri-aist/rgbd-immersion) - Implementation of depth on a portion of a sphere to approximate reality and the FoV of the Azure Kinect camera (Raphaël)
 - [rgb-d_fusion](https://github.com/isri-aist/rgb-d_fusion) - ROS2 Azure Kinect integration within Unreal Engine for immersive teleoperation (Raphael)
 - [ACFITSIO](https://github.com/isri-aist/ACFITSIO) - Library to use FITS images.
 
